@@ -2,13 +2,19 @@
 int main()
 {
     char str[100];
-    puts("Enter name:");
+    int i,len=0,tem=0;
+    puts("Enter any name:");
     gets(str);
-    
-    int i,w=0;
+
     for(i=0;str[i]!='\0';i++){
-        if(str[i]== ' ' && str[i+1]==' ')
-        w++;
+        len++;
     }
-    printf("%d",w);
+
+    for(i=0;i<len/2;i++){
+        tem=str[i];
+        str[i]=str[len-1-i];
+        str[len-1-i]=tem;
+
+    }
+    puts(str);
 }
