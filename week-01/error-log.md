@@ -1,28 +1,18 @@
 
-# Week 07 – Error Log
+# Week 08 – Error Log
 
 | Problem | Error Type | What Went Wrong? | How I Fixed It |
 string
 ## My Most Important Mistake
 
-1.Mistake to declare
-  str[i]=str[j]
-2.forget to use if condition .
-3.i have to use use break after each condition.
-4.no mistakes.
-
+1.forget to declare to string.
+2.mistake in str[k].
+3.forget to use max in int.
+4.for reverse word i have to use i>=0.
 
 ## How I Will Avoid It Next Time
 
-1.tem=str[i];
-  str[i]=str[j];
-  str[j]=tem;
-2.if(str[i]==ch){
-    count++;
-}
-3.printf("Not palindrome");
-  break;
-4.no mistakes.  
-
-
-
+1.char str1[100],str2[100];
+2.str[k]=str[k+1];
+3.int i,max;
+4.for(i=end;i>=0;i--){}
